@@ -57,9 +57,9 @@ By following this guide, you will:
 | 🔗 Jovay network | [Jovay Mainnet](../network-information.md#jovay-mainnet) |
 | 🔗 Associated L1 | Ethereum |
 | 📦 Snapshot CDN | `https://dl.jovay.io/snapshot/` |
-| 🗜️ Snapshot ID | `20261119_14474115` (published 2026-11-19) |
-| 📏 Snapshot L2 stable height | `14474115` |
-| ⚓ Snapshot L1 anchor | `26447170` (indexing starts from the following L1 block) |
+| 🗜️ Snapshot ID | `20261203_14891915` (published 2026-12-03) |
+| 📏 Snapshot L2 stable height | `14891915` |
+| ⚓ Snapshot L1 anchor | `26547653` (indexing starts from the following L1 block) |
 | 🐳 SD image used by this guide | `jovay-release-registry.cn-hongkong.cr.aliyuncs.com/jovay/l2-sequencer:0.15.0-rc1` (Mainnet restore validation pending) |
 | 📬 L2 `RELAYER_ADDRESS` | `0xae13ce4cd416cb4598865aa5ac8d13532bd3cd99` |
 | 📜 L1 Rollup contract | [`0xe0a28b8918a62edb825055221a1df12c7c81bac1`](https://etherscan.io/address/0xe0a28b8918a62edb825055221a1df12c7c81bac1) |

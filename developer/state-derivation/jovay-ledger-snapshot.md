@@ -28,7 +28,7 @@ Archive names follow **`YYYYMMDD_BLOCKHEIGHT.tar.gz`** (`YYYYMMDD` = publish dat
 
 > 💾 **Capacity planning:** The current Testnet archive is **138,551,618,497 bytes (about 129.0 GiB compressed)**. A previous Testnet ledger occupied approximately **360 GiB** uncompressed; allow for further growth. Keep the archive and extracted ledger on the same filesystem only if it has at least **600 GiB free**, including room for database growth. Snapshot sizes will increase as the chain grows.
 
-> 💾 **Mainnet capacity:** The current Mainnet archive is **20,827,535,188 bytes (about 19.4 GiB compressed)**. Budget for the downloaded archive and restored databases, plus room for database growth and recovery.
+> 💾 **Mainnet capacity:** The current Mainnet archive is **21,402,597,676 bytes (about 19.9 GiB compressed)**. Budget for the downloaded archive and restored databases, plus room for database growth and recovery.
 
 ## 🎯 What You Need From a Snapshot
 
@@ -56,13 +56,13 @@ The latest Testnet snapshot was published on **2026-12-04**. Its L2 stable heigh
 
 ### Mainnet (Ethereum L1)
 
-The latest Mainnet snapshot was published on **2026-11-19**. Its L2 stable height is **`14474115`** and its matching L1 anchor is **`26447170`**.
+The latest Mainnet snapshot was published on **2026-12-03**. Its L2 stable height is **`14891915`** and its matching L1 anchor is **`26547653`**.
 
 | File | L2 block height | File name | Checksums | Download |
 | --- | --- | --- | --- | --- |
 | 📜 **genesis.conf** | — | `genesis.conf` | MD5: `502c910cbc21137c606621622fe67d28`<br>SHA-256: `d436f01b2e25d1946e63d885cb1dd3136da0e3d3beaf300f6f3f4482aff6b5d9` | [link](https://dl.jovay.io/snapshot/genesis.conf) |
-| 🗜️ **Ledger snapshot** | `14474115` | `20261119_14474115.tar.gz` | MD5: `50ea28c847cfbda3914b02e7f921fcfd`<br>SHA-256: `2f0f44e688fb7f6f35f8fc5fdb3801f2ef2787b4dd988e6d612be95fdfcec1a4` | [link](https://dl.jovay.io/snapshot/20261119_14474115.tar.gz) |
-| ⚓ **snapshot_anchor.json** | `14474115` | `snapshot_anchor.json` | MD5: `218e70067c425d39c2c615160b3bbccc`<br>SHA-256: `03f129b53ad677e1c91fdd75bd8600eabd1db09632325a918d65f0c87065f19a` | [link](https://dl.jovay.io/state-derivation/20261119_14474115/snapshot_anchor.json) |
+| 🗜️ **Ledger snapshot** | `14891915` | `20261203_14891915.tar.gz` | MD5: `81da22f7554ce2d3410ccb8b8ee4d21c`<br>SHA-256: `a77640ae026c40d76cbad5426f0824a661a1d1314da93be91a17274522c62446` | [link](https://dl.jovay.io/snapshot/20261203_14891915.tar.gz) |
+| ⚓ **snapshot_anchor.json** | `14891915` | `snapshot_anchor.json` | MD5: `5a91de0ba0134d2127c99284f0611ee7`<br>SHA-256: `8355c759140c493ea92c8ce9fce023c50df224eb8b95366a15e855871acf0839` | [link](https://dl.jovay.io/state-derivation/20261203_14891915/snapshot_anchor.json) |
 
 > 📌 **Validation status.** Both files are available over HTTPS. The archive size matches the upload record, and the downloaded anchor matches its published checksums. Verify your complete downloads against the release checksums above. End-to-end validation of snapshot restore and batch derivation with the public **`0.15.0-rc1`** image is pending for this release.
 
