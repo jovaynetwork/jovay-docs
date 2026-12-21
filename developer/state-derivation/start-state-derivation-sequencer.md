@@ -42,9 +42,9 @@ By following this guide, you will:
 | 🔗 Jovay network | [Jovay Testnet](../network-information.md#jovay-testnet) |
 | 🔗 Associated L1 | Sepolia |
 | 📦 Snapshot CDN | `https://dl-testnet.jovay.io/snapshot/` |
-| 🗜️ Snapshot ID | `20261204_49115806` (published 2026-12-04) |
-| 📏 Snapshot L2 stable height | `49115806` |
-| ⚓ Snapshot L1 anchor | `12267936` (indexing starts from the following L1 block) |
+| 🗜️ Snapshot ID | `20261218_49538272` (published 2026-12-18) |
+| 📏 Snapshot L2 stable height | `49538272` |
+| ⚓ Snapshot L1 anchor | `12360990` (indexing starts from the following L1 block) |
 | 🐳 Recommended SD image | `jovay-release-registry.cn-hongkong.cr.aliyuncs.com/jovay/l2-sequencer:0.15.0-rc1` (product version `0.15.0`) |
 | 📬 L2 `RELAYER_ADDRESS` | `0xeb623ce3eb46b1d943ba56a09b17c6be9e5b3712` |
 | 📜 L1 Rollup contract | [`0x79C0bB4EE51D7557E012f2f52db4A4ff85Ca3196`](https://sepolia.etherscan.io/address/0x79C0bB4EE51D7557E012f2f52db4A4ff85Ca3196) |
@@ -57,9 +57,9 @@ By following this guide, you will:
 | 🔗 Jovay network | [Jovay Mainnet](../network-information.md#jovay-mainnet) |
 | 🔗 Associated L1 | Ethereum |
 | 📦 Snapshot CDN | `https://dl.jovay.io/snapshot/` |
-| 🗜️ Snapshot ID | `20261203_14891915` (published 2026-12-03) |
-| 📏 Snapshot L2 stable height | `14891915` |
-| ⚓ Snapshot L1 anchor | `26547653` (indexing starts from the following L1 block) |
+| 🗜️ Snapshot ID | `20261217_15311366` (published 2026-12-17) |
+| 📏 Snapshot L2 stable height | `15311366` |
+| ⚓ Snapshot L1 anchor | `26648103` (indexing starts from the following L1 block) |
 | 🐳 SD image used by this guide | `jovay-release-registry.cn-hongkong.cr.aliyuncs.com/jovay/l2-sequencer:0.15.0-rc1` (Mainnet restore validation pending) |
 | 📬 L2 `RELAYER_ADDRESS` | `0xae13ce4cd416cb4598865aa5ac8d13532bd3cd99` |
 | 📜 L1 Rollup contract | [`0xe0a28b8918a62edb825055221a1df12c7c81bac1`](https://etherscan.io/address/0xe0a28b8918a62edb825055221a1df12c7c81bac1) |
@@ -81,7 +81,7 @@ Before getting started, make sure you have:
 
 ### Shell variables
 
-The commands below use **Testnet** snapshot **`20261204_49115806`**, published on **2026-12-04**. Before running them, check the [snapshot table](./jovay-ledger-snapshot.md#testnet-sepolia-l1) for a newer release and its validation status. Use that release's snapshot ID and matching anchor together; your Beacon provider must serve all required Blob data after its L1 anchor.
+The commands below use **Testnet** snapshot **`20261218_49538272`**, published on **2026-12-18**. Before running them, check the [snapshot table](./jovay-ledger-snapshot.md#testnet-sepolia-l1) for a newer release and its validation status. Use that release's snapshot ID and matching anchor together; your Beacon provider must serve all required Blob data after its L1 anchor.
 
 ```bash
 export SD_DEPLOY_DIR=/mnt/l2_sd_sequencer # your working path
@@ -89,7 +89,7 @@ export IMAGE=jovay-release-registry.cn-hongkong.cr.aliyuncs.com/jovay/l2-sequenc
 export SNAPSHOT_DOWNLOAD_DIR="${SD_DEPLOY_DIR}/downloads" # absolute path; remains valid after cd
 
 # Published Testnet example; use the latest release listed in the snapshot table.
-export SNAPSHOT_ID=20261204_49115806
+export SNAPSHOT_ID=20261218_49538272
 
 # Verify capacity before downloading or extracting the snapshot
 df -h "$(dirname "${SD_DEPLOY_DIR}")"

@@ -26,9 +26,9 @@ Archive names follow **`YYYYMMDD_BLOCKHEIGHT.tar.gz`** (`YYYYMMDD` = publish dat
 
 > ⚠️ **Blob availability:** An SD Sequencer must fetch every rollup Blob published after the snapshot's L1 anchor. Ethereum consensus nodes are required to serve Blob sidecars for only [**4,096 epochs (about 18 days)**](https://eips.ethereum.org/EIPS/eip-4844#parameters). Always use the latest snapshot below; an older snapshot may no longer be usable with a standard Beacon provider even if its archive is still downloadable.
 
-> 💾 **Capacity planning:** The current Testnet archive is **138,551,618,497 bytes (about 129.0 GiB compressed)**. A previous Testnet ledger occupied approximately **360 GiB** uncompressed; allow for further growth. Keep the archive and extracted ledger on the same filesystem only if it has at least **600 GiB free**, including room for database growth. Snapshot sizes will increase as the chain grows.
+> 💾 **Capacity planning:** The current Testnet archive is **139,140,405,250 bytes (about 129.6 GiB compressed)**. A previous Testnet ledger occupied approximately **360 GiB** uncompressed; allow for further growth. Keep the archive and extracted ledger on the same filesystem only if it has at least **600 GiB free**, including room for database growth. Snapshot sizes will increase as the chain grows.
 
-> 💾 **Mainnet capacity:** The current Mainnet archive is **21,402,597,676 bytes (about 19.9 GiB compressed)**. Budget for the downloaded archive and restored databases, plus room for database growth and recovery.
+> 💾 **Mainnet capacity:** The current Mainnet archive is **21,984,335,837 bytes (about 20.5 GiB compressed)**. Budget for the downloaded archive and restored databases, plus room for database growth and recovery.
 
 ## 🎯 What You Need From a Snapshot
 
@@ -44,25 +44,25 @@ Before starting an SD Sequencer, download **all three** artifacts for your targe
 
 ### Testnet (Sepolia L1)
 
-The latest Testnet snapshot was published on **2026-12-04**. Its L2 stable height is **`49115806`** and its matching L1 anchor is **`12267936`**. Before starting SD, confirm that your Beacon provider can still serve all required Blob data after this anchor; publication does not guarantee ongoing Blob availability.
+The latest Testnet snapshot was published on **2026-12-18**. Its L2 stable height is **`49538272`** and its matching L1 anchor is **`12360990`**. Before starting SD, confirm that your Beacon provider can still serve all required Blob data after this anchor; publication does not guarantee ongoing Blob availability.
 
 | File | Recommended Sequencer version | L2 block height | File name | Checksums | Download |
 | --- | --- | --- | --- | --- | --- |
 | 📜 **genesis.conf** | `0.15.0-rc1` | — | `genesis.conf` | MD5: `1b6ad3d9fa67a596ca094e89bd2280ee`<br>SHA-256: `772cdd59b915787a5bca57f7bba0584333081f8749a7f702f5bba60819000fad` | [link](https://dl-testnet.jovay.io/snapshot/genesis.conf) |
-| 🗜️ **Ledger snapshot** | `0.15.0-rc1` | `49115806` | `20261204_49115806.tar.gz` | MD5: `aed08a50f7a4886f9e669927f71ab413`<br>SHA-256: `b10c1e454b055f69f47dbd77cc2c06115bb9d6ea05b4a02798fc6ecc834734d1` | [link](https://dl-testnet.jovay.io/snapshot/20261204_49115806.tar.gz) |
-| ⚓ **snapshot_anchor.json** | `0.15.0-rc1` | `49115806` | `snapshot_anchor.json` | MD5: `306648b46367e55fc50bbede635c9bb1`<br>SHA-256: `692c4646d274360250412b1cea45b7cf5af69c3872adf54a76f9e0e5f696db16` | [link](https://dl-testnet.jovay.io/state-derivation/20261204_49115806/snapshot_anchor.json) |
+| 🗜️ **Ledger snapshot** | `0.15.0-rc1` | `49538272` | `20261218_49538272.tar.gz` | MD5: `b09914c18a15f215abc245d95b52c4fb`<br>SHA-256: `13d0206fe254368675c18730b439123f2ab2ca777d9c031018c66043fc795341` | [link](https://dl-testnet.jovay.io/snapshot/20261218_49538272.tar.gz) |
+| ⚓ **snapshot_anchor.json** | `0.15.0-rc1` | `49538272` | `snapshot_anchor.json` | MD5: `5f26198ac81cbc68c1a0a515b5f527c2`<br>SHA-256: `5211ee79f4e80cc97d87ac065dadff50378177e823d471e9764500dafd337609` | [link](https://dl-testnet.jovay.io/state-derivation/20261218_49538272/snapshot_anchor.json) |
 
 > 📌 **Validation status:** Snapshot creation, upload, and public HTTPS checks succeeded. The archive checksums above are the publisher's release values; verify your complete download before use. This specific snapshot has not yet been revalidated end to end by restoring an SD Sequencer and deriving subsequent batches with the public **`0.15.0-rc1`** image.
 
 ### Mainnet (Ethereum L1)
 
-The latest Mainnet snapshot was published on **2026-12-03**. Its L2 stable height is **`14891915`** and its matching L1 anchor is **`26547653`**.
+The latest Mainnet snapshot was published on **2026-12-17**. Its L2 stable height is **`15311366`** and its matching L1 anchor is **`26648103`**.
 
 | File | L2 block height | File name | Checksums | Download |
 | --- | --- | --- | --- | --- |
 | 📜 **genesis.conf** | — | `genesis.conf` | MD5: `502c910cbc21137c606621622fe67d28`<br>SHA-256: `d436f01b2e25d1946e63d885cb1dd3136da0e3d3beaf300f6f3f4482aff6b5d9` | [link](https://dl.jovay.io/snapshot/genesis.conf) |
-| 🗜️ **Ledger snapshot** | `14891915` | `20261203_14891915.tar.gz` | MD5: `81da22f7554ce2d3410ccb8b8ee4d21c`<br>SHA-256: `a77640ae026c40d76cbad5426f0824a661a1d1314da93be91a17274522c62446` | [link](https://dl.jovay.io/snapshot/20261203_14891915.tar.gz) |
-| ⚓ **snapshot_anchor.json** | `14891915` | `snapshot_anchor.json` | MD5: `5a91de0ba0134d2127c99284f0611ee7`<br>SHA-256: `8355c759140c493ea92c8ce9fce023c50df224eb8b95366a15e855871acf0839` | [link](https://dl.jovay.io/state-derivation/20261203_14891915/snapshot_anchor.json) |
+| 🗜️ **Ledger snapshot** | `15311366` | `20261217_15311366.tar.gz` | MD5: `1a0cd9bddc2a1da1ac0af5a36460cec7`<br>SHA-256: `992f7d6c4e7c5b0bed9f0605000e90500176f26be9746e209bfd8aca97724079` | [link](https://dl.jovay.io/snapshot/20261217_15311366.tar.gz) |
+| ⚓ **snapshot_anchor.json** | `15311366` | `snapshot_anchor.json` | MD5: `436ea4ae42e59f5256bc40153dfbf8d5`<br>SHA-256: `e6bbbc94c988de43a603d48aeb4e2f879d28e452d6f6426da4f1affb66231605` | [link](https://dl.jovay.io/state-derivation/20261217_15311366/snapshot_anchor.json) |
 
 > 📌 **Validation status.** Both files are available over HTTPS. The archive size matches the upload record, and the downloaded anchor matches its published checksums. Verify your complete downloads against the release checksums above. End-to-end validation of snapshot restore and batch derivation with the public **`0.15.0-rc1`** image is pending for this release.
 
@@ -106,11 +106,11 @@ Snapshots from a multi-disk source use the same layout: the database directories
 
 ## ⚓ `snapshot_anchor.json` Format
 
-For example, the Testnet snapshot `20261204_49115806` has the following matching file:
+For example, the Testnet snapshot `20261218_49538272` has the following matching file:
 
 ```json
 {
-  "l1_start_block_number": 12267936
+  "l1_start_block_number": 12360990
 }
 ```
 
